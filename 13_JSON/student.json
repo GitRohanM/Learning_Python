@@ -1,0 +1,17 @@
+{
+    "name": "Rohan",
+    "age": 24,
+    "city": "Jalandhar",
+    "subjects": [
+        "Python",
+        "C++",
+        "Java",
+        "SQL"
+    ],
+    "scores": {
+        "Python": 97,
+        "C++": 95,
+        "Java": 90,
+        "SQL": 92
+    }
+}
